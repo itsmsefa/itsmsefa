@@ -9,9 +9,11 @@ In the open I build **openjidai**, two free tools for working with AI agents:
 
 Both run on your own computer, under the MIT licence: [openjidai.com](https://openjidai.com)
 
+As co-founder of Jidai Labs, I design and build Jay, an enterprise AI agent, and teach teams to use Claude and Claude Code on their own work.
+
 ## Earlier
 
 - [machineLearning](https://github.com/itsmsefa/machineLearning): notebooks on decision trees, random forests, XGBoost and cross-validation
 - [NeurophProject](https://github.com/itsmsefa/NeurophProject): comparing neural network topologies with Neuroph, in Java
 
-I also teach AI workshops at Jidai Labs. You can reach me on [LinkedIn](https://www.linkedin.com/in/sefa-%C3%B6zdemir-bb5b38162/).
+You can reach me on [LinkedIn](https://www.linkedin.com/in/msefaozdemir).
